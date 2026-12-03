@@ -2,7 +2,7 @@
  "_id": "zOftYNtQgKjHoj8I",
  "name": "Avatar de Kallyadranoch",
  "type": "npc",
- "img": "icons/svg/mystery-man.svg",
+ "img": "modules/t20-avatares-de-arton/assets/retratos/kallyadranoch.webp",
  "folder": null,
  "system": {
   "atributos": {
@@ -1412,7 +1412,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "icons/svg/mystery-man.svg"
+   "src": "modules/t20-avatares-de-arton/assets/retratos/kallyadranoch.webp"
   }
  },
  "sort": 0,

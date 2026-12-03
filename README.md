@@ -33,3 +33,17 @@ Os ataques, o ND e a lista de habilidades de cada avatar ficam na tabela `AVATAR
 ### Release
 
 Suba a versão em `package.json`, escreva a seção `## <versão>` no `CHANGELOG.md` e faça push na `main`. O workflow **Release** compila os compêndios e publica `module.zip` e `module.json` na tag `v<versão>`.
+
+## Tela inicial
+
+`assets/tela-inicial.webp` (1920×1080) mostra os 20 deuses em arco sobre um céu cósmico, com "O Retorno dos Deuses" no centro. Ela tem dois usos:
+
+- **Tela de entrada do Foundry** (a página de login): na tela de configuração, edite o mundo e, em *Imagem de fundo*, use `modules/t20-avatares-de-arton/assets/tela-inicial.webp`.
+- **Cena de abertura:** importe a cena *O Retorno dos Deuses* do compêndio **Tela Inicial** e marque-a como cena inicial.
+
+Para gerar de novo a tela e os retratos a partir do PDF:
+
+```
+python tools/arte.py "<PDF do Deuses de Arton>"
+python tools/extrair.py "<PDF do Deuses de Arton>"
+```

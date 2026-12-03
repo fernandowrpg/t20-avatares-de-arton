@@ -2,7 +2,7 @@
  "_id": "hJ3r3XztR0RTvXrv",
  "name": "Avatar de Khalmyr",
  "type": "npc",
- "img": "icons/svg/mystery-man.svg",
+ "img": "modules/t20-avatares-de-arton/assets/retratos/khalmyr.webp",
  "folder": null,
  "system": {
   "atributos": {
@@ -1364,7 +1364,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "icons/svg/mystery-man.svg"
+   "src": "modules/t20-avatares-de-arton/assets/retratos/khalmyr.webp"
   }
  },
  "sort": 0,

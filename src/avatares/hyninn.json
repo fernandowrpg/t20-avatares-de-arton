@@ -2,7 +2,7 @@
  "_id": "2Ir7DvsYcTEHIWzh",
  "name": "Avatar de Hyninn",
  "type": "npc",
- "img": "icons/svg/mystery-man.svg",
+ "img": "modules/t20-avatares-de-arton/assets/retratos/hyninn.webp",
  "folder": null,
  "system": {
   "atributos": {
@@ -1409,7 +1409,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "icons/svg/mystery-man.svg"
+   "src": "modules/t20-avatares-de-arton/assets/retratos/hyninn.webp"
   }
  },
  "sort": 0,

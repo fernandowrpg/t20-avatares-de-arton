@@ -1,8 +1,8 @@
 {
 	"id": "t20-avatares-de-arton",
 	"title": "Avatares de Arton",
-	"description": "Os 20 avatares dos deuses do Panteão, do livro Deuses de Arton, como ameaças do Tormenta20: atributos, perícias, ataques e todas as habilidades, prontos para arrastar para a cena.",
-	"version": "1.0.0",
+	"description": "Os 20 avatares dos deuses do Panteão, do livro Deuses de Arton, como ameaças do Tormenta20: atributos, perícias, ataques, todas as habilidades e a ilustração de cada um, prontos para arrastar para a cena. Inclui a tela inicial O Retorno dos Deuses, com os 20 deuses sobre Endor.",
+	"version": "1.1.0",
 	"authors": [
 		{
 			"name": "fernandowrpg"
@@ -37,6 +37,17 @@
 				"ASSISTANT": "OWNER"
 			},
 			"flags": {}
+		},
+		{
+			"name": "cenas",
+			"label": "Tela Inicial",
+			"path": "packs/cenas",
+			"type": "Scene",
+			"ownership": {
+				"PLAYER": "OBSERVER",
+				"ASSISTANT": "OWNER"
+			},
+			"flags": {}
 		}
 	],
 	"packFolders": [
@@ -45,7 +56,8 @@
 			"sorting": "a",
 			"color": "#b8860b",
 			"packs": [
-				"avatares"
+				"avatares",
+				"cenas"
 			]
 		}
 	],
@@ -56,7 +68,7 @@
 	},
 	"url": "https://github.com/fernandowrpg/t20-avatares-de-arton",
 	"manifest": "https://github.com/fernandowrpg/t20-avatares-de-arton/releases/latest/download/module.json",
-	"download": "https://github.com/fernandowrpg/t20-avatares-de-arton/releases/download/v1.0.0/module.zip",
+	"download": "https://github.com/fernandowrpg/t20-avatares-de-arton/releases/download/v1.1.0/module.zip",
 	"bugs": "https://github.com/fernandowrpg/t20-avatares-de-arton/issues",
 	"readme": "https://github.com/fernandowrpg/t20-avatares-de-arton/blob/main/README.md",
 	"changelog": "https://github.com/fernandowrpg/t20-avatares-de-arton/blob/main/CHANGELOG.md"

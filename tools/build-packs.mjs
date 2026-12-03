@@ -1,4 +1,4 @@
-// Compila src/avatares/*.json (gerados por tools/extrair.py) no compêndio LevelDB packs/avatares.
+// Compila src/avatares/*.json (gerados por tools/extrair.py) em packs/avatares e src/cenas/*.json em packs/cenas.
 import { mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -26,5 +26,20 @@ arquivos.forEach((arquivo, i) => {
 });
 rmSync(DESTINO, { recursive: true, force: true });
 await compilePack(TMP, DESTINO, { log: false });
+
+// Cenas: a tela inicial "O Retorno dos Deuses" (src/cenas/*.json, escritas à mão).
+const SRC_CENAS = join(RAIZ, "src", "cenas");
+const TMP_CENAS = join(RAIZ, ".build", "cenas");
+const DESTINO_CENAS = join(RAIZ, "packs", "cenas");
+mkdirSync(TMP_CENAS, { recursive: true });
+const cenas = readdirSync(SRC_CENAS).filter((f) => f.endsWith(".json")).sort();
+cenas.forEach((arquivo, i) => {
+	const cena = JSON.parse(readFileSync(join(SRC_CENAS, arquivo), "utf8"));
+	cena.sort = (i + 1) * 100000;
+	cena._stats = STATS;
+	writeFileSync(join(TMP_CENAS, arquivo), JSON.stringify(cena, null, 2));
+});
+rmSync(DESTINO_CENAS, { recursive: true, force: true });
+await compilePack(TMP_CENAS, DESTINO_CENAS, { log: false });
 rmSync(join(RAIZ, ".build"), { recursive: true, force: true });
-console.log(`Compêndio compilado: ${arquivos.length} avatar(es).`);
+console.log(`Compêndios compilados: ${arquivos.length} avatar(es), ${cenas.length} cena(s).`);

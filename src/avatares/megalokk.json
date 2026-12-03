@@ -2,7 +2,7 @@
  "_id": "zDGnY9ucOfZ2Ue1J",
  "name": "Avatar de Megalokk",
  "type": "npc",
- "img": "icons/svg/mystery-man.svg",
+ "img": "modules/t20-avatares-de-arton/assets/retratos/megalokk.webp",
  "folder": null,
  "system": {
   "atributos": {
@@ -1357,7 +1357,7 @@
   "width": 4,
   "height": 4,
   "texture": {
-   "src": "icons/svg/mystery-man.svg"
+   "src": "modules/t20-avatares-de-arton/assets/retratos/megalokk.webp"
   }
  },
  "sort": 0,

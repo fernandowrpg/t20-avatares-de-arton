@@ -2,7 +2,7 @@
  "_id": "Zc4lDrmgpt1VWP58",
  "name": "Avatar de Thwor",
  "type": "npc",
- "img": "icons/svg/mystery-man.svg",
+ "img": "modules/t20-avatares-de-arton/assets/retratos/thwor.webp",
  "folder": null,
  "system": {
   "atributos": {
@@ -1133,7 +1133,7 @@
   "width": 3,
   "height": 3,
   "texture": {
-   "src": "icons/svg/mystery-man.svg"
+   "src": "modules/t20-avatares-de-arton/assets/retratos/thwor.webp"
   }
  },
  "sort": 0,

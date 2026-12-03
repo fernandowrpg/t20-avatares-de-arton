@@ -2,7 +2,7 @@
  "_id": "0b4FcOroPB8c6aIg",
  "name": "Avatar de Lena",
  "type": "npc",
- "img": "icons/svg/mystery-man.svg",
+ "img": "modules/t20-avatares-de-arton/assets/retratos/lena.webp",
  "folder": null,
  "system": {
   "atributos": {
@@ -908,7 +908,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "icons/svg/mystery-man.svg"
+   "src": "modules/t20-avatares-de-arton/assets/retratos/lena.webp"
   }
  },
  "sort": 0,

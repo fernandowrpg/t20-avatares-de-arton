@@ -2,7 +2,7 @@
  "_id": "aS8RGEYU6FA4fPdf",
  "name": "Avatar de Thyatis",
  "type": "npc",
- "img": "icons/svg/mystery-man.svg",
+ "img": "modules/t20-avatares-de-arton/assets/retratos/thyatis.webp",
  "folder": null,
  "system": {
   "atributos": {
@@ -1361,7 +1361,7 @@
   "width": 3,
   "height": 3,
   "texture": {
-   "src": "icons/svg/mystery-man.svg"
+   "src": "modules/t20-avatares-de-arton/assets/retratos/thyatis.webp"
   }
  },
  "sort": 0,

@@ -2,7 +2,7 @@
  "_id": "xeHLvQdLTVge78fo",
  "name": "Avatar de Lin-Wu",
  "type": "npc",
- "img": "icons/svg/mystery-man.svg",
+ "img": "modules/t20-avatares-de-arton/assets/retratos/lin-wu.webp",
  "folder": null,
  "system": {
   "atributos": {
@@ -1251,7 +1251,7 @@
   "width": 3,
   "height": 3,
   "texture": {
-   "src": "icons/svg/mystery-man.svg"
+   "src": "modules/t20-avatares-de-arton/assets/retratos/lin-wu.webp"
   }
  },
  "sort": 0,
