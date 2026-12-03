@@ -1,0 +1,1369 @@
+{
+ "_id": "aS8RGEYU6FA4fPdf",
+ "name": "Avatar de Thyatis",
+ "type": "npc",
+ "img": "icons/svg/mystery-man.svg",
+ "folder": null,
+ "system": {
+  "atributos": {
+   "for": {
+    "value": 0,
+    "bonus": 0,
+    "base": 12,
+    "racial": 0
+   },
+   "des": {
+    "value": 0,
+    "bonus": 0,
+    "base": 8,
+    "racial": 0
+   },
+   "con": {
+    "value": 0,
+    "bonus": 0,
+    "base": 12,
+    "racial": 0
+   },
+   "int": {
+    "value": 0,
+    "bonus": 0,
+    "base": 11,
+    "racial": 0
+   },
+   "sab": {
+    "value": 0,
+    "bonus": 0,
+    "base": 16,
+    "racial": 0
+   },
+   "car": {
+    "value": 0,
+    "bonus": 0,
+    "base": 10,
+    "racial": 0
+   }
+  },
+  "attributes": {
+   "cd": 47,
+   "pv": {
+    "value": 1140,
+    "min": -570,
+    "max": 1140,
+    "temp": 0
+   },
+   "pm": {
+    "value": 0,
+    "min": 0,
+    "max": 0,
+    "temp": 0
+   },
+   "movement": {
+    "burrow": {
+     "base": 0,
+     "bonus": []
+    },
+    "climb": {
+     "base": 0,
+     "bonus": []
+    },
+    "fly": {
+     "base": 18.0,
+     "bonus": []
+    },
+    "swim": {
+     "base": 0,
+     "bonus": []
+    },
+    "walk": {
+     "base": 0,
+     "bonus": []
+    },
+    "unit": "m",
+    "hover": false,
+    "tags": []
+   },
+   "defesa": {
+    "base": 51,
+    "value": 0,
+    "outros": 0,
+    "atributo": "des",
+    "pda": 0,
+    "bonus": [],
+    "condi": 0
+   },
+   "sentidos": {
+    "value": [
+     "escuro"
+    ],
+    "custom": ""
+   },
+   "conjuracao": "sab",
+   "nivel": {
+    "value": 20,
+    "xp": {
+     "value": 0,
+     "pct": 0,
+     "proximo": 0
+    }
+   },
+   "nd": "19",
+   "carga": {
+    "value": 0,
+    "base": 10,
+    "bonus": [],
+    "max": 0,
+    "pct": 0,
+    "encumbered": false,
+    "atributo": "for",
+    "limit": 0
+   },
+   "treino": 0
+  },
+  "detalhes": {
+   "biography": {
+    "value": "<p><strong>ND 19</strong> — Espírito Enorme. <em>Deuses de Arton, p. 221.</em></p><p><strong>Sentidos:</strong> visão no escuro. <strong>Deslocamento:</strong> Voo 18m (12q).</p><p><strong>Defesas especiais:</strong> evasão,  imunidade a doenças,  fogo e medo,  maior que a morte,  redução de dano 10/trevas</p><p><strong>Perícias:</strong> Conhecimento +31, Diplomacia +30, Intuição +36, Religião +33.</p>",
+    "public": ""
+   },
+   "raca": "",
+   "tipo": "esp",
+   "divindade": "Thyatis",
+   "equipamento": "",
+   "resistencias": "evasão,  imunidade a doenças,  fogo e medo,  maior que a morte,  redução de dano 10/trevas",
+   "tesouro": "Pena flamejante (se o portador da pena morrer, ela é automaticamente consumida e ele é ressuscitado após 1d6 rodadas).",
+   "role": "solo",
+   "origem": "",
+   "ataquescac": "Mordida +52 (5d10+30 mais 20d6+30 fogo, x2); Duas garras +52 (5d8+30, x2)",
+   "movimento": "Voo 18m (12q)",
+   "ataquesad": ""
+  },
+  "tracos": {
+   "tamanho": "eno",
+   "resistencias": {
+    "perda": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "acido": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "corte": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "eletricidade": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "essencia": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "fogo": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": true,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "frio": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "impacto": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "luz": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "psiquico": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "perfuracao": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "trevas": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "dano": {
+     "value": 10,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    }
+   },
+   "ic": {
+    "value": [],
+    "custom": ""
+   },
+   "idiomas": {
+    "value": [
+     "comum"
+    ]
+   },
+   "profArmaduras": {
+    "value": []
+   },
+   "profArmas": {
+    "value": []
+   }
+  },
+  "dinheiro": {
+   "tl": 0,
+   "to": 0,
+   "tp": 0,
+   "tc": 0
+  },
+  "pericias": {
+   "acro": {
+    "value": 0,
+    "atributo": "des",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "ades": {
+    "value": 0,
+    "atributo": "car",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "atle": {
+    "value": 0,
+    "atributo": "for",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "atua": {
+    "value": 0,
+    "atributo": "car",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "cava": {
+    "value": 0,
+    "atributo": "des",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "conh": {
+    "value": 0,
+    "atributo": "int",
+    "outros": 4,
+    "treinado": true,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "cura": {
+    "value": 0,
+    "atributo": "sab",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "dipl": {
+    "value": 0,
+    "atributo": "car",
+    "outros": 4,
+    "treinado": true,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "enga": {
+    "value": 0,
+    "atributo": "car",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "fort": {
+    "value": 0,
+    "atributo": "con",
+    "outros": -3,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "furt": {
+    "value": 0,
+    "atributo": "des",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "guer": {
+    "value": 0,
+    "atributo": "int",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "inic": {
+    "value": 0,
+    "atributo": "des",
+    "outros": 7,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "inti": {
+    "value": 0,
+    "atributo": "car",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "intu": {
+    "value": 0,
+    "atributo": "sab",
+    "outros": 4,
+    "treinado": true,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "inve": {
+    "value": 0,
+    "atributo": "int",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "joga": {
+    "value": 0,
+    "atributo": "car",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "ladi": {
+    "value": 0,
+    "atributo": "des",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "luta": {
+    "value": 0,
+    "atributo": "for",
+    "outros": 30,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "mist": {
+    "value": 0,
+    "atributo": "int",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "nobr": {
+    "value": 0,
+    "atributo": "int",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "ofi0": {
+    "value": 0,
+    "atributo": "int",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "perc": {
+    "value": 0,
+    "atributo": "sab",
+    "outros": 10,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "pilo": {
+    "value": 0,
+    "atributo": "des",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "pont": {
+    "value": 0,
+    "atributo": "des",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "refl": {
+    "value": 0,
+    "atributo": "des",
+    "outros": 14,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "reli": {
+    "value": 0,
+    "atributo": "sab",
+    "outros": 1,
+    "treinado": true,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "sobr": {
+    "value": 0,
+    "atributo": "sab",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "vont": {
+    "value": 0,
+    "atributo": "sab",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   }
+  }
+ },
+ "items": [
+  {
+   "_id": "t7z20iZW45SKY9l1",
+   "name": "Mordida",
+   "type": "arma",
+   "img": "icons/skills/melee/strike-sword-steel-yellow.webp",
+   "system": {
+    "description": {
+     "value": "<p>Mordida: ataque +52, dano 5d10+30 (perfuracao) mais 20d6+30 fogo, crítico x2.</p>",
+     "unidentified": ""
+    },
+    "source": "Deuses de Arton",
+    "equipado": 1,
+    "equipado2": {
+     "slot": 0,
+     "type": "hand"
+    },
+    "carregado": true,
+    "peso": 0,
+    "espacos": 0,
+    "qtd": 1,
+    "preco": 0,
+    "pv": {
+     "value": 0,
+     "max": 0
+    },
+    "rd": 0,
+    "rolls": [
+     {
+      "name": "Ataque",
+      "key": "ataque0",
+      "type": "ataque",
+      "parts": [
+       [
+        "1d20",
+        "",
+        ""
+       ],
+       [
+        "52",
+        "",
+        ""
+       ]
+      ],
+      "versatil": "",
+      "adaptavel": ""
+     },
+     {
+      "name": "Dano",
+      "key": "dano1",
+      "type": "dano",
+      "parts": [
+       [
+        "5d10+30",
+        "perfuracao",
+        ""
+       ],
+       [
+        "20d6+30",
+        "fogo",
+        ""
+       ]
+      ],
+      "versatil": "",
+      "adaptavel": ""
+     }
+    ],
+    "criticoM": 20,
+    "criticoX": 2,
+    "alcance": "",
+    "tipoUso": "sim",
+    "propriedades": {
+     "ada": false,
+     "agi": false,
+     "alo": false,
+     "arr": false,
+     "dst": false,
+     "dms": false,
+     "dup": false,
+     "lev": false,
+     "mun": false,
+     "ver": false,
+     "des": false,
+     "hib": false
+    },
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "ativacao": {
+     "custo": null,
+     "condicao": "",
+     "execucao": "",
+     "qtd": "",
+     "special": ""
+    },
+    "consume": {
+     "amount": null,
+     "mpMultiplier": false,
+     "type": "",
+     "target": ""
+    },
+    "chatGif": "",
+    "proficiencia": "natural",
+    "proposito": "corpo-a-corpo",
+    "empunhadura": "leve",
+    "size": "normal",
+    "ataques": 0,
+    "rolltags": [],
+    "automationtags": [],
+    "enableAutoUpgrades": true
+   },
+   "effects": [],
+   "flags": {
+    "t20-avatares-de-arton": {
+     "avatar": "thyatis"
+    }
+   },
+   "sort": 100000,
+   "_key": "!actors.items!aS8RGEYU6FA4fPdf.t7z20iZW45SKY9l1"
+  },
+  {
+   "_id": "vk6dxLGLNTj6Y25r",
+   "name": "Duas garras",
+   "type": "arma",
+   "img": "icons/skills/melee/strike-sword-steel-yellow.webp",
+   "system": {
+    "description": {
+     "value": "<p>Duas garras: ataque +52, dano 5d8+30 (corte), crítico x2.</p>",
+     "unidentified": ""
+    },
+    "source": "Deuses de Arton",
+    "equipado": 1,
+    "equipado2": {
+     "slot": 0,
+     "type": "hand"
+    },
+    "carregado": true,
+    "peso": 0,
+    "espacos": 0,
+    "qtd": 1,
+    "preco": 0,
+    "pv": {
+     "value": 0,
+     "max": 0
+    },
+    "rd": 0,
+    "rolls": [
+     {
+      "name": "Ataque",
+      "key": "ataque0",
+      "type": "ataque",
+      "parts": [
+       [
+        "1d20",
+        "",
+        ""
+       ],
+       [
+        "52",
+        "",
+        ""
+       ]
+      ],
+      "versatil": "",
+      "adaptavel": ""
+     },
+     {
+      "name": "Dano",
+      "key": "dano1",
+      "type": "dano",
+      "parts": [
+       [
+        "5d8+30",
+        "corte",
+        ""
+       ]
+      ],
+      "versatil": "",
+      "adaptavel": ""
+     }
+    ],
+    "criticoM": 20,
+    "criticoX": 2,
+    "alcance": "",
+    "tipoUso": "sim",
+    "propriedades": {
+     "ada": false,
+     "agi": false,
+     "alo": false,
+     "arr": false,
+     "dst": false,
+     "dms": false,
+     "dup": false,
+     "lev": false,
+     "mun": false,
+     "ver": false,
+     "des": false,
+     "hib": false
+    },
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "ativacao": {
+     "custo": null,
+     "condicao": "",
+     "execucao": "",
+     "qtd": "",
+     "special": ""
+    },
+    "consume": {
+     "amount": null,
+     "mpMultiplier": false,
+     "type": "",
+     "target": ""
+    },
+    "chatGif": "",
+    "proficiencia": "natural",
+    "proposito": "corpo-a-corpo",
+    "empunhadura": "leve",
+    "size": "normal",
+    "ataques": 0,
+    "rolltags": [],
+    "automationtags": [],
+    "enableAutoUpgrades": true
+   },
+   "effects": [],
+   "flags": {
+    "t20-avatares-de-arton": {
+     "avatar": "thyatis"
+    }
+   },
+   "sort": 100001,
+   "_key": "!actors.items!aS8RGEYU6FA4fPdf.vk6dxLGLNTj6Y25r"
+  },
+  {
+   "_id": "OILGjUYmiexENFsO",
+   "name": "Armas Abençoadas",
+   "type": "poder",
+   "img": "icons/magic/symbols/runes-star-orange.webp",
+   "system": {
+    "description": {
+     "value": "<p>As armas naturais do Avatar de Thyatis são consideradas mágicas e sagradas; elas causam +4d8 pontos de dano contra devotos de deuses que canalizam apenas energia negativa e criaturas malignas (a critério do mestre).</p>",
+     "unidentified": ""
+    },
+    "source": "Deuses de Arton",
+    "ativacao": {
+     "execucao": "",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "racial",
+    "subtipo": "",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   },
+   "effects": [],
+   "flags": {
+    "t20-avatares-de-arton": {
+     "avatar": "thyatis"
+    }
+   },
+   "sort": 200000,
+   "_key": "!actors.items!aS8RGEYU6FA4fPdf.OILGjUYmiexENFsO"
+  },
+  {
+   "_id": "lqqRnVYwvZwHZAdR",
+   "name": "Canto da Fênix",
+   "type": "poder",
+   "img": "icons/magic/symbols/runes-star-orange.webp",
+   "system": {
+    "description": {
+     "value": "<p><em>Reação</em></p><p>Quando o Avatar chega a 0 PV ou menos, seu corpo explode. Todas as criaturas em um raio de 30m sofrem 300 pontos de dano de fogo (Fort CD 47 reduz à metade).</p>",
+     "unidentified": ""
+    },
+    "source": "Deuses de Arton",
+    "ativacao": {
+     "execucao": "reaction",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "racial",
+    "subtipo": "",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   },
+   "effects": [],
+   "flags": {
+    "t20-avatares-de-arton": {
+     "avatar": "thyatis"
+    }
+   },
+   "sort": 200001,
+   "_key": "!actors.items!aS8RGEYU6FA4fPdf.lqqRnVYwvZwHZAdR"
+  },
+  {
+   "_id": "kfbpfJBnOofPujNi",
+   "name": "Centelha Divina",
+   "type": "poder",
+   "img": "icons/magic/symbols/runes-star-orange.webp",
+   "system": {
+    "description": {
+     "value": "<p>O Avatar pode lançar qualquer magia divina como um clérigo de 19º nível sem gastar PM (CD 47, limite de PM 19). Uma vez por rodada, ele pode lançar Alterar Destino ou Segunda Chance como uma ação livre.</p>",
+     "unidentified": ""
+    },
+    "source": "Deuses de Arton",
+    "ativacao": {
+     "execucao": "",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "racial",
+    "subtipo": "",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   },
+   "effects": [],
+   "flags": {
+    "t20-avatares-de-arton": {
+     "avatar": "thyatis"
+    }
+   },
+   "sort": 200002,
+   "_key": "!actors.items!aS8RGEYU6FA4fPdf.kfbpfJBnOofPujNi"
+  },
+  {
+   "_id": "hAVBG1sbsFriXY75",
+   "name": "Destino Reescrito",
+   "type": "poder",
+   "img": "icons/magic/symbols/runes-star-orange.webp",
+   "system": {
+    "description": {
+     "value": "<p>Uma criatura que morra na presença do Avatar é ressuscitada 1d6 rodadas após sua morte. Pelas próximas 24 horas essa criatura ficará inconsciente, imersa em um sono profundo permeado por visões enviadas por Thyatis. As visões revelam o motivo da presença do Avatar e carregam um comando que deve ser obedecido pela criatura (geralmente, uma missão em nome de Thyatis, definida pelo mestre). Até que a missão seja cumprida, a cada semana em que a criatura não estiver ativamente buscando cumprir a missão, ela recebe uma penalidade cumulativa de –2 em todos os testes.</p>",
+     "unidentified": ""
+    },
+    "source": "Deuses de Arton",
+    "ativacao": {
+     "execucao": "",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "racial",
+    "subtipo": "",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   },
+   "effects": [],
+   "flags": {
+    "t20-avatares-de-arton": {
+     "avatar": "thyatis"
+    }
+   },
+   "sort": 200003,
+   "_key": "!actors.items!aS8RGEYU6FA4fPdf.hAVBG1sbsFriXY75"
+  },
+  {
+   "_id": "gnLgoyRGWtpeyD49",
+   "name": "Fogo Purificador",
+   "type": "poder",
+   "img": "icons/magic/symbols/runes-star-orange.webp",
+   "system": {
+    "description": {
+     "value": "<p>Dano de fogo causado pelo Avatar ignora RD, e imunidade a fogo apenas o reduz à metade.</p>",
+     "unidentified": ""
+    },
+    "source": "Deuses de Arton",
+    "ativacao": {
+     "execucao": "",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "racial",
+    "subtipo": "",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   },
+   "effects": [],
+   "flags": {
+    "t20-avatares-de-arton": {
+     "avatar": "thyatis"
+    }
+   },
+   "sort": 200004,
+   "_key": "!actors.items!aS8RGEYU6FA4fPdf.gnLgoyRGWtpeyD49"
+  },
+  {
+   "_id": "StLmQmS9NIDIlHKX",
+   "name": "Não Há Morte",
+   "type": "poder",
+   "img": "icons/magic/symbols/runes-star-orange.webp",
+   "system": {
+    "description": {
+     "value": "<p>Quando Avatar explode por sua habilidade Canto da Fênix, ressurge no mesmo local, 1d6 rodadas depois. Ele retorna completamente restaurado, mas com apenas metade dos seus pontos de vida iniciais. Ele não pode usar esta habilidade novamente até recuperar todos os seus PV.</p>",
+     "unidentified": ""
+    },
+    "source": "Deuses de Arton",
+    "ativacao": {
+     "execucao": "",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "racial",
+    "subtipo": "",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   },
+   "effects": [],
+   "flags": {
+    "t20-avatares-de-arton": {
+     "avatar": "thyatis"
+    }
+   },
+   "sort": 200005,
+   "_key": "!actors.items!aS8RGEYU6FA4fPdf.StLmQmS9NIDIlHKX"
+  },
+  {
+   "_id": "k6yT2vR6OQ7yMBnu",
+   "name": "Telepatia Inata",
+   "type": "poder",
+   "img": "icons/magic/symbols/runes-star-orange.webp",
+   "system": {
+    "description": {
+     "value": "<p>O Avatar pode se comunicar telepaticamente com qualquer criatura em alcance longo.</p>",
+     "unidentified": ""
+    },
+    "source": "Deuses de Arton",
+    "ativacao": {
+     "execucao": "",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "racial",
+    "subtipo": "",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   },
+   "effects": [],
+   "flags": {
+    "t20-avatares-de-arton": {
+     "avatar": "thyatis"
+    }
+   },
+   "sort": 200006,
+   "_key": "!actors.items!aS8RGEYU6FA4fPdf.k6yT2vR6OQ7yMBnu"
+  },
+  {
+   "_id": "sT6tV7aczi8Jricn",
+   "name": "Visão Flamejante",
+   "type": "poder",
+   "img": "icons/magic/symbols/runes-star-orange.webp",
+   "system": {
+    "description": {
+     "value": "<p>O Avatar está permanentemente sob efeito das magias Visão Mística, com o aprimoramento que permite enxergar criaturas e objetos invisíveis, e Visão da Verdade.</p>",
+     "unidentified": ""
+    },
+    "source": "Deuses de Arton",
+    "ativacao": {
+     "execucao": "",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "racial",
+    "subtipo": "",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   },
+   "effects": [],
+   "flags": {
+    "t20-avatares-de-arton": {
+     "avatar": "thyatis"
+    }
+   },
+   "sort": 200007,
+   "_key": "!actors.items!aS8RGEYU6FA4fPdf.sT6tV7aczi8Jricn"
+  }
+ ],
+ "effects": [],
+ "flags": {
+  "tormenta20": {
+   "version": "1.5.015"
+  },
+  "t20-avatares-de-arton": {
+   "avatar": "thyatis",
+   "deus": "Thyatis",
+   "nd": "19",
+   "cor": "#e8641c"
+  }
+ },
+ "prototypeToken": {
+  "name": "Avatar de Thyatis",
+  "actorLink": true,
+  "disposition": 1,
+  "displayBars": 20,
+  "displayName": 20,
+  "bar1": {
+   "attribute": "attributes.pv"
+  },
+  "bar2": {
+   "attribute": "attributes.pm"
+  },
+  "width": 3,
+  "height": 3,
+  "texture": {
+   "src": "icons/svg/mystery-man.svg"
+  }
+ },
+ "sort": 0,
+ "_key": "!actors!aS8RGEYU6FA4fPdf"
+}

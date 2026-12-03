@@ -1,0 +1,1542 @@
+{
+ "_id": "N01DjaLSjjhxVZgS",
+ "name": "Avatar de Allihanna",
+ "type": "npc",
+ "img": "icons/svg/mystery-man.svg",
+ "folder": null,
+ "system": {
+  "atributos": {
+   "for": {
+    "value": 0,
+    "bonus": 0,
+    "base": 8,
+    "racial": 0
+   },
+   "des": {
+    "value": 0,
+    "bonus": 0,
+    "base": 8,
+    "racial": 0
+   },
+   "con": {
+    "value": 0,
+    "bonus": 0,
+    "base": 10,
+    "racial": 0
+   },
+   "int": {
+    "value": 0,
+    "bonus": 0,
+    "base": 7,
+    "racial": 0
+   },
+   "sab": {
+    "value": 0,
+    "bonus": 0,
+    "base": 14,
+    "racial": 0
+   },
+   "car": {
+    "value": 0,
+    "bonus": 0,
+    "base": 10,
+    "racial": 0
+   }
+  },
+  "attributes": {
+   "cd": 49,
+   "pv": {
+    "value": 1200,
+    "min": -600,
+    "max": 1200,
+    "temp": 0
+   },
+   "pm": {
+    "value": 0,
+    "min": 0,
+    "max": 0,
+    "temp": 0
+   },
+   "movement": {
+    "burrow": {
+     "base": 15.0,
+     "bonus": []
+    },
+    "climb": {
+     "base": 15.0,
+     "bonus": []
+    },
+    "fly": {
+     "base": 15.0,
+     "bonus": []
+    },
+    "swim": {
+     "base": 15.0,
+     "bonus": []
+    },
+    "walk": {
+     "base": 15,
+     "bonus": []
+    },
+    "unit": "m",
+    "hover": false,
+    "tags": []
+   },
+   "defesa": {
+    "base": 53,
+    "value": 0,
+    "outros": 0,
+    "atributo": "des",
+    "pda": 0,
+    "bonus": [],
+    "condi": 0
+   },
+   "sentidos": {
+    "value": [
+     "escuro",
+     "faro"
+    ],
+    "custom": ""
+   },
+   "conjuracao": "sab",
+   "nivel": {
+    "value": 20,
+    "xp": {
+     "value": 0,
+     "pct": 0,
+     "proximo": 0
+    }
+   },
+   "nd": "20",
+   "carga": {
+    "value": 0,
+    "base": 10,
+    "bonus": [],
+    "max": 0,
+    "pct": 0,
+    "encumbered": false,
+    "atributo": "for",
+    "limit": 0
+   },
+   "treino": 0
+  },
+  "detalhes": {
+   "biography": {
+    "value": "<p><strong>ND 20</strong> — Espírito Enorme. <em>Deuses de Arton, p. 157.</em></p><p><strong>Sentidos:</strong> faro, visão no escuro. <strong>Deslocamento:</strong> 15m (10q), escalada 15m (6q), escavação 15m (10q), natação 15m (10q), voo 15m (10q), sem redução por terreno difícil natural.</p><p><strong>Defesas especiais:</strong> não pode ser flanqueado,  maior que a morte,  redução de dano 20,  resistência a magia +5</p><p><strong>Perícias:</strong> Adestramento +41, Atletismo +26, Furtividade +26, Intimidação +28, Intuição +32, Misticismo +25, Religião +32, Sobrevivência +35.</p>",
+    "public": ""
+   },
+   "raca": "",
+   "tipo": "esp",
+   "divindade": "Allihanna",
+   "equipamento": "",
+   "resistencias": "não pode ser flanqueado,  maior que a morte,  redução de dano 20,  resistência a magia +5",
+   "tesouro": "Nenhum.",
+   "role": "solo",
+   "origem": "",
+   "ataquescac": "Arsenal natural: Cauda +54 (8d12+29, x2); Arsenal natural: Chifres +54 (10d10+24, x2); Arsenal natural: Garra +54 (6d12+31, 19); Arsenal natural: Mordida +54 (8d12+28, x3); Arsenal natural: Tentáculo +54 (6d10+39, x2)",
+   "movimento": "15m (10q), escalada 15m (6q), escavação 15m (10q), natação 15m (10q), voo 15m (10q), sem redução por terreno difícil natural",
+   "ataquesad": ""
+  },
+  "tracos": {
+   "tamanho": "eno",
+   "resistencias": {
+    "perda": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "acido": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "corte": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "eletricidade": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "essencia": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "fogo": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "frio": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "impacto": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "luz": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "psiquico": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "perfuracao": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "trevas": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "dano": {
+     "value": 20,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    }
+   },
+   "ic": {
+    "value": [],
+    "custom": ""
+   },
+   "idiomas": {
+    "value": [
+     "comum"
+    ]
+   },
+   "profArmaduras": {
+    "value": []
+   },
+   "profArmas": {
+    "value": []
+   }
+  },
+  "dinheiro": {
+   "tl": 0,
+   "to": 0,
+   "tp": 0,
+   "tc": 0
+  },
+  "pericias": {
+   "acro": {
+    "value": 0,
+    "atributo": "des",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "ades": {
+    "value": 0,
+    "atributo": "car",
+    "outros": 15,
+    "treinado": true,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "atle": {
+    "value": 0,
+    "atributo": "for",
+    "outros": 2,
+    "treinado": true,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "atua": {
+    "value": 0,
+    "atributo": "car",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "cava": {
+    "value": 0,
+    "atributo": "des",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "conh": {
+    "value": 0,
+    "atributo": "int",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "cura": {
+    "value": 0,
+    "atributo": "sab",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "dipl": {
+    "value": 0,
+    "atributo": "car",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "enga": {
+    "value": 0,
+    "atributo": "car",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "fort": {
+    "value": 0,
+    "atributo": "con",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "furt": {
+    "value": 0,
+    "atributo": "des",
+    "outros": 2,
+    "treinado": true,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "guer": {
+    "value": 0,
+    "atributo": "int",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "inic": {
+    "value": 0,
+    "atributo": "des",
+    "outros": 8,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "inti": {
+    "value": 0,
+    "atributo": "car",
+    "outros": 2,
+    "treinado": true,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "intu": {
+    "value": 0,
+    "atributo": "sab",
+    "outros": 2,
+    "treinado": true,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "inve": {
+    "value": 0,
+    "atributo": "int",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "joga": {
+    "value": 0,
+    "atributo": "car",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "ladi": {
+    "value": 0,
+    "atributo": "des",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "luta": {
+    "value": 0,
+    "atributo": "for",
+    "outros": 36,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "mist": {
+    "value": 0,
+    "atributo": "int",
+    "outros": 2,
+    "treinado": true,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "nobr": {
+    "value": 0,
+    "atributo": "int",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "ofi0": {
+    "value": 0,
+    "atributo": "int",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "perc": {
+    "value": 0,
+    "atributo": "sab",
+    "outros": 8,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "pilo": {
+    "value": 0,
+    "atributo": "des",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "pont": {
+    "value": 0,
+    "atributo": "des",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "refl": {
+    "value": 0,
+    "atributo": "des",
+    "outros": 16,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "reli": {
+    "value": 0,
+    "atributo": "sab",
+    "outros": 2,
+    "treinado": true,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "sobr": {
+    "value": 0,
+    "atributo": "sab",
+    "outros": 5,
+    "treinado": true,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "vont": {
+    "value": 0,
+    "atributo": "sab",
+    "outros": 4,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   }
+  }
+ },
+ "items": [
+  {
+   "_id": "uj8Y2ZSiXynHmomp",
+   "name": "Arsenal natural: Cauda",
+   "type": "arma",
+   "img": "icons/skills/melee/strike-sword-steel-yellow.webp",
+   "system": {
+    "description": {
+     "value": "<p>Arsenal natural: Cauda: ataque +54, dano 8d12+29 (impacto), crítico x2.</p>",
+     "unidentified": ""
+    },
+    "source": "Deuses de Arton",
+    "equipado": 1,
+    "equipado2": {
+     "slot": 0,
+     "type": "hand"
+    },
+    "carregado": true,
+    "peso": 0,
+    "espacos": 0,
+    "qtd": 1,
+    "preco": 0,
+    "pv": {
+     "value": 0,
+     "max": 0
+    },
+    "rd": 0,
+    "rolls": [
+     {
+      "name": "Ataque",
+      "key": "ataque0",
+      "type": "ataque",
+      "parts": [
+       [
+        "1d20",
+        "",
+        ""
+       ],
+       [
+        "54",
+        "",
+        ""
+       ]
+      ],
+      "versatil": "",
+      "adaptavel": ""
+     },
+     {
+      "name": "Dano",
+      "key": "dano1",
+      "type": "dano",
+      "parts": [
+       [
+        "8d12+29",
+        "impacto",
+        ""
+       ]
+      ],
+      "versatil": "",
+      "adaptavel": ""
+     }
+    ],
+    "criticoM": 20,
+    "criticoX": 2,
+    "alcance": "",
+    "tipoUso": "sim",
+    "propriedades": {
+     "ada": false,
+     "agi": false,
+     "alo": false,
+     "arr": false,
+     "dst": false,
+     "dms": false,
+     "dup": false,
+     "lev": false,
+     "mun": false,
+     "ver": false,
+     "des": false,
+     "hib": false
+    },
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "ativacao": {
+     "custo": null,
+     "condicao": "",
+     "execucao": "",
+     "qtd": "",
+     "special": ""
+    },
+    "consume": {
+     "amount": null,
+     "mpMultiplier": false,
+     "type": "",
+     "target": ""
+    },
+    "chatGif": "",
+    "proficiencia": "natural",
+    "proposito": "corpo-a-corpo",
+    "empunhadura": "leve",
+    "size": "normal",
+    "ataques": 0,
+    "rolltags": [],
+    "automationtags": [],
+    "enableAutoUpgrades": true
+   },
+   "effects": [],
+   "flags": {
+    "t20-avatares-de-arton": {
+     "avatar": "allihanna"
+    }
+   },
+   "sort": 100000,
+   "_key": "!actors.items!N01DjaLSjjhxVZgS.uj8Y2ZSiXynHmomp"
+  },
+  {
+   "_id": "CBhzX5MYD2wQQRRX",
+   "name": "Arsenal natural: Chifres",
+   "type": "arma",
+   "img": "icons/skills/melee/strike-sword-steel-yellow.webp",
+   "system": {
+    "description": {
+     "value": "<p>Arsenal natural: Chifres: ataque +54, dano 10d10+24 (perfuracao), crítico x2.</p>",
+     "unidentified": ""
+    },
+    "source": "Deuses de Arton",
+    "equipado": 1,
+    "equipado2": {
+     "slot": 0,
+     "type": "hand"
+    },
+    "carregado": true,
+    "peso": 0,
+    "espacos": 0,
+    "qtd": 1,
+    "preco": 0,
+    "pv": {
+     "value": 0,
+     "max": 0
+    },
+    "rd": 0,
+    "rolls": [
+     {
+      "name": "Ataque",
+      "key": "ataque0",
+      "type": "ataque",
+      "parts": [
+       [
+        "1d20",
+        "",
+        ""
+       ],
+       [
+        "54",
+        "",
+        ""
+       ]
+      ],
+      "versatil": "",
+      "adaptavel": ""
+     },
+     {
+      "name": "Dano",
+      "key": "dano1",
+      "type": "dano",
+      "parts": [
+       [
+        "10d10+24",
+        "perfuracao",
+        ""
+       ]
+      ],
+      "versatil": "",
+      "adaptavel": ""
+     }
+    ],
+    "criticoM": 20,
+    "criticoX": 2,
+    "alcance": "",
+    "tipoUso": "sim",
+    "propriedades": {
+     "ada": false,
+     "agi": false,
+     "alo": false,
+     "arr": false,
+     "dst": false,
+     "dms": false,
+     "dup": false,
+     "lev": false,
+     "mun": false,
+     "ver": false,
+     "des": false,
+     "hib": false
+    },
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "ativacao": {
+     "custo": null,
+     "condicao": "",
+     "execucao": "",
+     "qtd": "",
+     "special": ""
+    },
+    "consume": {
+     "amount": null,
+     "mpMultiplier": false,
+     "type": "",
+     "target": ""
+    },
+    "chatGif": "",
+    "proficiencia": "natural",
+    "proposito": "corpo-a-corpo",
+    "empunhadura": "leve",
+    "size": "normal",
+    "ataques": 0,
+    "rolltags": [],
+    "automationtags": [],
+    "enableAutoUpgrades": true
+   },
+   "effects": [],
+   "flags": {
+    "t20-avatares-de-arton": {
+     "avatar": "allihanna"
+    }
+   },
+   "sort": 100001,
+   "_key": "!actors.items!N01DjaLSjjhxVZgS.CBhzX5MYD2wQQRRX"
+  },
+  {
+   "_id": "DoTLsCLZUgiqumyR",
+   "name": "Arsenal natural: Garra",
+   "type": "arma",
+   "img": "icons/skills/melee/strike-sword-steel-yellow.webp",
+   "system": {
+    "description": {
+     "value": "<p>Arsenal natural: Garra: ataque +54, dano 6d12+31 (corte), crítico 19.</p>",
+     "unidentified": ""
+    },
+    "source": "Deuses de Arton",
+    "equipado": 1,
+    "equipado2": {
+     "slot": 0,
+     "type": "hand"
+    },
+    "carregado": true,
+    "peso": 0,
+    "espacos": 0,
+    "qtd": 1,
+    "preco": 0,
+    "pv": {
+     "value": 0,
+     "max": 0
+    },
+    "rd": 0,
+    "rolls": [
+     {
+      "name": "Ataque",
+      "key": "ataque0",
+      "type": "ataque",
+      "parts": [
+       [
+        "1d20",
+        "",
+        ""
+       ],
+       [
+        "54",
+        "",
+        ""
+       ]
+      ],
+      "versatil": "",
+      "adaptavel": ""
+     },
+     {
+      "name": "Dano",
+      "key": "dano1",
+      "type": "dano",
+      "parts": [
+       [
+        "6d12+31",
+        "corte",
+        ""
+       ]
+      ],
+      "versatil": "",
+      "adaptavel": ""
+     }
+    ],
+    "criticoM": 19,
+    "criticoX": 2,
+    "alcance": "",
+    "tipoUso": "sim",
+    "propriedades": {
+     "ada": false,
+     "agi": false,
+     "alo": false,
+     "arr": false,
+     "dst": false,
+     "dms": false,
+     "dup": false,
+     "lev": false,
+     "mun": false,
+     "ver": false,
+     "des": false,
+     "hib": false
+    },
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "ativacao": {
+     "custo": null,
+     "condicao": "",
+     "execucao": "",
+     "qtd": "",
+     "special": ""
+    },
+    "consume": {
+     "amount": null,
+     "mpMultiplier": false,
+     "type": "",
+     "target": ""
+    },
+    "chatGif": "",
+    "proficiencia": "natural",
+    "proposito": "corpo-a-corpo",
+    "empunhadura": "leve",
+    "size": "normal",
+    "ataques": 0,
+    "rolltags": [],
+    "automationtags": [],
+    "enableAutoUpgrades": true
+   },
+   "effects": [],
+   "flags": {
+    "t20-avatares-de-arton": {
+     "avatar": "allihanna"
+    }
+   },
+   "sort": 100002,
+   "_key": "!actors.items!N01DjaLSjjhxVZgS.DoTLsCLZUgiqumyR"
+  },
+  {
+   "_id": "0YfTDEwPw37UASk6",
+   "name": "Arsenal natural: Mordida",
+   "type": "arma",
+   "img": "icons/skills/melee/strike-sword-steel-yellow.webp",
+   "system": {
+    "description": {
+     "value": "<p>Arsenal natural: Mordida: ataque +54, dano 8d12+28 (perfuracao), crítico x3.</p>",
+     "unidentified": ""
+    },
+    "source": "Deuses de Arton",
+    "equipado": 1,
+    "equipado2": {
+     "slot": 0,
+     "type": "hand"
+    },
+    "carregado": true,
+    "peso": 0,
+    "espacos": 0,
+    "qtd": 1,
+    "preco": 0,
+    "pv": {
+     "value": 0,
+     "max": 0
+    },
+    "rd": 0,
+    "rolls": [
+     {
+      "name": "Ataque",
+      "key": "ataque0",
+      "type": "ataque",
+      "parts": [
+       [
+        "1d20",
+        "",
+        ""
+       ],
+       [
+        "54",
+        "",
+        ""
+       ]
+      ],
+      "versatil": "",
+      "adaptavel": ""
+     },
+     {
+      "name": "Dano",
+      "key": "dano1",
+      "type": "dano",
+      "parts": [
+       [
+        "8d12+28",
+        "perfuracao",
+        ""
+       ]
+      ],
+      "versatil": "",
+      "adaptavel": ""
+     }
+    ],
+    "criticoM": 20,
+    "criticoX": 3,
+    "alcance": "",
+    "tipoUso": "sim",
+    "propriedades": {
+     "ada": false,
+     "agi": false,
+     "alo": false,
+     "arr": false,
+     "dst": false,
+     "dms": false,
+     "dup": false,
+     "lev": false,
+     "mun": false,
+     "ver": false,
+     "des": false,
+     "hib": false
+    },
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "ativacao": {
+     "custo": null,
+     "condicao": "",
+     "execucao": "",
+     "qtd": "",
+     "special": ""
+    },
+    "consume": {
+     "amount": null,
+     "mpMultiplier": false,
+     "type": "",
+     "target": ""
+    },
+    "chatGif": "",
+    "proficiencia": "natural",
+    "proposito": "corpo-a-corpo",
+    "empunhadura": "leve",
+    "size": "normal",
+    "ataques": 0,
+    "rolltags": [],
+    "automationtags": [],
+    "enableAutoUpgrades": true
+   },
+   "effects": [],
+   "flags": {
+    "t20-avatares-de-arton": {
+     "avatar": "allihanna"
+    }
+   },
+   "sort": 100003,
+   "_key": "!actors.items!N01DjaLSjjhxVZgS.0YfTDEwPw37UASk6"
+  },
+  {
+   "_id": "HoaE3v4Tw1MnNMJc",
+   "name": "Arsenal natural: Tentáculo",
+   "type": "arma",
+   "img": "icons/skills/melee/strike-sword-steel-yellow.webp",
+   "system": {
+    "description": {
+     "value": "<p>Arsenal natural: Tentáculo: ataque +54, dano 6d10+39 (impacto), crítico x2.</p>",
+     "unidentified": ""
+    },
+    "source": "Deuses de Arton",
+    "equipado": 1,
+    "equipado2": {
+     "slot": 0,
+     "type": "hand"
+    },
+    "carregado": true,
+    "peso": 0,
+    "espacos": 0,
+    "qtd": 1,
+    "preco": 0,
+    "pv": {
+     "value": 0,
+     "max": 0
+    },
+    "rd": 0,
+    "rolls": [
+     {
+      "name": "Ataque",
+      "key": "ataque0",
+      "type": "ataque",
+      "parts": [
+       [
+        "1d20",
+        "",
+        ""
+       ],
+       [
+        "54",
+        "",
+        ""
+       ]
+      ],
+      "versatil": "",
+      "adaptavel": ""
+     },
+     {
+      "name": "Dano",
+      "key": "dano1",
+      "type": "dano",
+      "parts": [
+       [
+        "6d10+39",
+        "impacto",
+        ""
+       ]
+      ],
+      "versatil": "",
+      "adaptavel": ""
+     }
+    ],
+    "criticoM": 20,
+    "criticoX": 2,
+    "alcance": "",
+    "tipoUso": "sim",
+    "propriedades": {
+     "ada": false,
+     "agi": false,
+     "alo": false,
+     "arr": false,
+     "dst": false,
+     "dms": false,
+     "dup": false,
+     "lev": false,
+     "mun": false,
+     "ver": false,
+     "des": false,
+     "hib": false
+    },
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "ativacao": {
+     "custo": null,
+     "condicao": "",
+     "execucao": "",
+     "qtd": "",
+     "special": ""
+    },
+    "consume": {
+     "amount": null,
+     "mpMultiplier": false,
+     "type": "",
+     "target": ""
+    },
+    "chatGif": "",
+    "proficiencia": "natural",
+    "proposito": "corpo-a-corpo",
+    "empunhadura": "leve",
+    "size": "normal",
+    "ataques": 0,
+    "rolltags": [],
+    "automationtags": [],
+    "enableAutoUpgrades": true
+   },
+   "effects": [],
+   "flags": {
+    "t20-avatares-de-arton": {
+     "avatar": "allihanna"
+    }
+   },
+   "sort": 100004,
+   "_key": "!actors.items!N01DjaLSjjhxVZgS.HoaE3v4Tw1MnNMJc"
+  },
+  {
+   "_id": "z8mE8IuXccOjWAaF",
+   "name": "Arsenal Natural",
+   "type": "poder",
+   "img": "icons/magic/symbols/runes-star-orange.webp",
+   "system": {
+    "description": {
+     "value": "<p>Quando faz cada um de seus ataques de Arsenal Natural, o Avatar de Allihanna escolhe uma das armas naturais a seguir. Ele pode escolher a mesma arma múltiplas vezes.</p><ul><li>Cauda. Dano 8d12+29, alcance 6m.</li><li>Chifres. Dano 10d10+24, ignora 10 pontos de redução de dano do alvo.</li><li>Garra. Dano 6d12+31, 19, caso acerte dois ataques de garra em uma mesma criatura no mesmo turno, causa mais 4d12 pontos de dano.</li><li>Mordida. Dano 8d12+28, x3, caso acerte, pode fazer a manobra derrubar como uma ação livre (teste +59).</li><li>Tentáculo. Dano 6d10+39, caso acerte, pode fazer a manobra agarrar como uma ação livre (teste +59).</li></ul>",
+     "unidentified": ""
+    },
+    "source": "Deuses de Arton",
+    "ativacao": {
+     "execucao": "",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "racial",
+    "subtipo": "",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   },
+   "effects": [],
+   "flags": {
+    "t20-avatares-de-arton": {
+     "avatar": "allihanna"
+    }
+   },
+   "sort": 200000,
+   "_key": "!actors.items!N01DjaLSjjhxVZgS.z8mE8IuXccOjWAaF"
+  },
+  {
+   "_id": "LXpLb47kkGrDkbK8",
+   "name": "Centelha Divina",
+   "type": "poder",
+   "img": "icons/magic/symbols/runes-star-orange.webp",
+   "system": {
+    "description": {
+     "value": "<p>O Avatar pode lançar qualquer magia divina como um clérigo de 20º nível sem gastar PM (CD 49, limite de PM 20). Se estiver em terreno natural, o custo das magias do Avatar é reduzido em –4 PM e a CD para resistir a elas aumenta em +4.</p>",
+     "unidentified": ""
+    },
+    "source": "Deuses de Arton",
+    "ativacao": {
+     "execucao": "",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "racial",
+    "subtipo": "",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   },
+   "effects": [],
+   "flags": {
+    "t20-avatares-de-arton": {
+     "avatar": "allihanna"
+    }
+   },
+   "sort": 200001,
+   "_key": "!actors.items!N01DjaLSjjhxVZgS.LXpLb47kkGrDkbK8"
+  },
+  {
+   "_id": "rP05mYiJNa5WwjXH",
+   "name": "Deusa dos Animais",
+   "type": "poder",
+   "img": "icons/magic/symbols/runes-star-orange.webp",
+   "system": {
+    "description": {
+     "value": "<p><em>Padrão</em></p><p>Cada animal em alcance médio deve fazer um teste de Vontade (CD 49). Se falhar, fica sob controle do Avatar até o fim da cena. Se o animal for um parceiro, em vez disso o personagem que ele segue faz um teste de Adestramento (CD 40) para evitar o controle. Animais sob controle do Avatar funcionam como parceiros (se um animal não tiver um tipo de parceiro definido, o mestre escolhe o mais adequado), não contam em seu limite de parceiros e seus benefícios são cumulativos.</p>",
+     "unidentified": ""
+    },
+    "source": "Deuses de Arton",
+    "ativacao": {
+     "execucao": "action",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "racial",
+    "subtipo": "",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   },
+   "effects": [],
+   "flags": {
+    "t20-avatares-de-arton": {
+     "avatar": "allihanna"
+    }
+   },
+   "sort": 200002,
+   "_key": "!actors.items!N01DjaLSjjhxVZgS.rP05mYiJNa5WwjXH"
+  },
+  {
+   "_id": "bIStfR2t4vUAcOka",
+   "name": "Forma Natural",
+   "type": "poder",
+   "img": "icons/magic/symbols/runes-star-orange.webp",
+   "system": {
+    "description": {
+     "value": "<p><em>Completa</em></p><p>O Avatar assume a forma de um animal ou planta a sua escolha de tamanho entre Pequeno e Enorme. Ele recebe +10 em testes de Enganação para se passar por essa criatura, mas seu Arsenal Natural fica limitado às armas compatíveis com a forma escolhida. Suas demais estatísticas não mudam.</p>",
+     "unidentified": ""
+    },
+    "source": "Deuses de Arton",
+    "ativacao": {
+     "execucao": "full",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "racial",
+    "subtipo": "",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   },
+   "effects": [],
+   "flags": {
+    "t20-avatares-de-arton": {
+     "avatar": "allihanna"
+    }
+   },
+   "sort": 200003,
+   "_key": "!actors.items!N01DjaLSjjhxVZgS.bIStfR2t4vUAcOka"
+  },
+  {
+   "_id": "9q9gjtHDp14CT7LJ",
+   "name": "Voz da Natureza",
+   "type": "poder",
+   "img": "icons/magic/symbols/runes-star-orange.webp",
+   "system": {
+    "description": {
+     "value": "<p>O Avatar pode falar com animais (como o efeito da magia Voz Divina).</p>",
+     "unidentified": ""
+    },
+    "source": "Deuses de Arton",
+    "ativacao": {
+     "execucao": "",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "racial",
+    "subtipo": "",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   },
+   "effects": [],
+   "flags": {
+    "t20-avatares-de-arton": {
+     "avatar": "allihanna"
+    }
+   },
+   "sort": 200004,
+   "_key": "!actors.items!N01DjaLSjjhxVZgS.9q9gjtHDp14CT7LJ"
+  }
+ ],
+ "effects": [],
+ "flags": {
+  "tormenta20": {
+   "version": "1.5.015"
+  },
+  "t20-avatares-de-arton": {
+   "avatar": "allihanna",
+   "deus": "Allihanna",
+   "nd": "20",
+   "cor": "#4f8a3a"
+  }
+ },
+ "prototypeToken": {
+  "name": "Avatar de Allihanna",
+  "actorLink": true,
+  "disposition": 1,
+  "displayBars": 20,
+  "displayName": 20,
+  "bar1": {
+   "attribute": "attributes.pv"
+  },
+  "bar2": {
+   "attribute": "attributes.pm"
+  },
+  "width": 3,
+  "height": 3,
+  "texture": {
+   "src": "icons/svg/mystery-man.svg"
+  }
+ },
+ "sort": 0,
+ "_key": "!actors!N01DjaLSjjhxVZgS"
+}

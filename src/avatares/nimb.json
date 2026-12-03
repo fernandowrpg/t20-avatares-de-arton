@@ -1,0 +1,1134 @@
+{
+ "_id": "H7PQxxRgGCDT7P7s",
+ "name": "Avatar de Nimb",
+ "type": "npc",
+ "img": "icons/svg/mystery-man.svg",
+ "folder": null,
+ "system": {
+  "atributos": {
+   "for": {
+    "value": 0,
+    "bonus": 0,
+    "base": 9,
+    "racial": 0
+   },
+   "des": {
+    "value": 0,
+    "bonus": 0,
+    "base": 11,
+    "racial": 0
+   },
+   "con": {
+    "value": 0,
+    "bonus": 0,
+    "base": 7,
+    "racial": 0
+   },
+   "int": {
+    "value": 0,
+    "bonus": 0,
+    "base": 17,
+    "racial": 0
+   },
+   "sab": {
+    "value": 0,
+    "bonus": 0,
+    "base": 10,
+    "racial": 0
+   },
+   "car": {
+    "value": 0,
+    "bonus": 0,
+    "base": 13,
+    "racial": 0
+   }
+  },
+  "attributes": {
+   "cd": 55,
+   "pv": {
+    "value": 4777,
+    "min": -2389,
+    "max": 4777,
+    "temp": 0
+   },
+   "pm": {
+    "value": 0,
+    "min": 0,
+    "max": 0,
+    "temp": 0
+   },
+   "movement": {
+    "burrow": {
+     "base": 0,
+     "bonus": []
+    },
+    "climb": {
+     "base": 0,
+     "bonus": []
+    },
+    "fly": {
+     "base": 0,
+     "bonus": []
+    },
+    "swim": {
+     "base": 0,
+     "bonus": []
+    },
+    "walk": {
+     "base": 0,
+     "bonus": []
+    },
+    "unit": "m",
+    "hover": false,
+    "tags": []
+   },
+   "defesa": {
+    "base": 50,
+    "value": 0,
+    "outros": 0,
+    "atributo": "des",
+    "pda": 0,
+    "bonus": [],
+    "condi": 0
+   },
+   "sentidos": {
+    "value": [],
+    "custom": ""
+   },
+   "conjuracao": "sab",
+   "nivel": {
+    "value": 20,
+    "xp": {
+     "value": 0,
+     "pct": 0,
+     "proximo": 0
+    }
+   },
+   "nd": "20",
+   "carga": {
+    "value": 0,
+    "base": 10,
+    "bonus": [],
+    "max": 0,
+    "pct": 0,
+    "encumbered": false,
+    "atributo": "for",
+    "limit": 0
+   },
+   "treino": 0
+  },
+  "detalhes": {
+   "biography": {
+    "value": "<p><strong>ND S+</strong> — Espírito (Nimb) Médio. <em>Deuses de Arton, p. 197.</em></p><p><strong>Sentidos:</strong> —. <strong>Deslocamento:</strong> sorrelfliflar 13,5m (9q; veja Sorrelfliflo Galunflante).</p><p><strong>Defesas especiais:</strong> imunidade a efeitos de adivinhação,  encantamento,  metamorfose e mentais,  maior que a morte,  redução de dano 21</p><p><strong>Perícias:</strong> Diplomacia +31, Jogatina +43, mais 1d12 perícias em +13 cada.</p><p><strong>Equipamento:</strong> Olhe para três itens ao seu redor, que não sejam celulares, computadores ou coisas do tipo. O Avatar tem um de cada desses itens, cada um com três encantos à escolha dele ou com o efeito de um acessório mágico que talvez exista em algum lugar do livro, ou não. E ele tem um queijo</p>",
+    "public": ""
+   },
+   "raca": "",
+   "tipo": "esp",
+   "divindade": "Nimb",
+   "equipamento": "Olhe para três itens ao seu redor, que não sejam celulares, computadores ou coisas do tipo. O Avatar tem um de cada desses itens, cada um com três encantos à escolha dele ou com o efeito de um acessório mágico que talvez exista em algum lugar do livro, ou não. E ele tem um queijo",
+   "resistencias": "imunidade a efeitos de adivinhação,  encantamento,  metamorfose e mentais,  maior que a morte,  redução de dano 21",
+   "tesouro": "Padrão.",
+   "role": "solo",
+   "origem": "",
+   "ataquescac": "",
+   "movimento": "sorrelfliflar 13,5m (9q; veja Sorrelfliflo Galunflante)",
+   "ataquesad": ""
+  },
+  "tracos": {
+   "tamanho": "med",
+   "resistencias": {
+    "perda": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "acido": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "corte": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "eletricidade": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "essencia": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "fogo": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "frio": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "impacto": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "luz": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "psiquico": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "perfuracao": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "trevas": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "dano": {
+     "value": 21,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    }
+   },
+   "ic": {
+    "value": [],
+    "custom": ""
+   },
+   "idiomas": {
+    "value": [
+     "comum"
+    ]
+   },
+   "profArmaduras": {
+    "value": []
+   },
+   "profArmas": {
+    "value": []
+   }
+  },
+  "dinheiro": {
+   "tl": 0,
+   "to": 0,
+   "tp": 0,
+   "tc": 0
+  },
+  "pericias": {
+   "acro": {
+    "value": 0,
+    "atributo": "des",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "ades": {
+    "value": 0,
+    "atributo": "car",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "atle": {
+    "value": 0,
+    "atributo": "for",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "atua": {
+    "value": 0,
+    "atributo": "car",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "cava": {
+    "value": 0,
+    "atributo": "des",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "conh": {
+    "value": 0,
+    "atributo": "int",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "cura": {
+    "value": 0,
+    "atributo": "sab",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "dipl": {
+    "value": 0,
+    "atributo": "car",
+    "outros": 2,
+    "treinado": true,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "enga": {
+    "value": 0,
+    "atributo": "car",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "fort": {
+    "value": 0,
+    "atributo": "con",
+    "outros": 10,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "furt": {
+    "value": 0,
+    "atributo": "des",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "guer": {
+    "value": 0,
+    "atributo": "int",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "inic": {
+    "value": 0,
+    "atributo": "des",
+    "outros": 10,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "inti": {
+    "value": 0,
+    "atributo": "car",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "intu": {
+    "value": 0,
+    "atributo": "sab",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "inve": {
+    "value": 0,
+    "atributo": "int",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "joga": {
+    "value": 0,
+    "atributo": "car",
+    "outros": 14,
+    "treinado": true,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "ladi": {
+    "value": 0,
+    "atributo": "des",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "luta": {
+    "value": 0,
+    "atributo": "for",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "mist": {
+    "value": 0,
+    "atributo": "int",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "nobr": {
+    "value": 0,
+    "atributo": "int",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "ofi0": {
+    "value": 0,
+    "atributo": "int",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "perc": {
+    "value": 0,
+    "atributo": "sab",
+    "outros": 1,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "pilo": {
+    "value": 0,
+    "atributo": "des",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "pont": {
+    "value": 0,
+    "atributo": "des",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "refl": {
+    "value": 0,
+    "atributo": "des",
+    "outros": 12,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "reli": {
+    "value": 0,
+    "atributo": "sab",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "sobr": {
+    "value": 0,
+    "atributo": "sab",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "vont": {
+    "value": 0,
+    "atributo": "sab",
+    "outros": 19,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   }
+  }
+ },
+ "items": [
+  {
+   "_id": "MfhvO9jwlAexpQVq",
+   "name": "Aura Caótica Derradeira",
+   "type": "poder",
+   "img": "icons/magic/symbols/runes-star-orange.webp",
+   "system": {
+    "description": {
+     "value": "<p>O Avatar de Nimb emana uma aura de puro Caos capaz de distorcer a própria existência de seus inimigos. No início do turno do Avatar, cada criatura em um raio de 90m perde 8d6 pontos de vida. Cada vez que rolar o valor máximo em um dado de dano da aura, role um dado extra e some ao dano total desta habilidade.</p>",
+     "unidentified": ""
+    },
+    "source": "Deuses de Arton",
+    "ativacao": {
+     "execucao": "",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "racial",
+    "subtipo": "",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   },
+   "effects": [],
+   "flags": {
+    "t20-avatares-de-arton": {
+     "avatar": "nimb"
+    }
+   },
+   "sort": 200000,
+   "_key": "!actors.items!H7PQxxRgGCDT7P7s.MfhvO9jwlAexpQVq"
+  },
+  {
+   "_id": "vPKpAKyhiTOkCf1T",
+   "name": "Centelha Divina",
+   "type": "poder",
+   "img": "icons/magic/symbols/runes-star-orange.webp",
+   "system": {
+    "description": {
+     "value": "<p>O Avatar pode lançar qualquer magia divina como um clérigo de 19,5º nível sem gastar PM (CD 55, limite de PM 21). Sempre que uma criatura obtém um resultado 1 no dado em um teste de resistência contra uma magia do Avatar, ela fica confusa.</p>",
+     "unidentified": ""
+    },
+    "source": "Deuses de Arton",
+    "ativacao": {
+     "execucao": "",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "racial",
+    "subtipo": "",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   },
+   "effects": [],
+   "flags": {
+    "t20-avatares-de-arton": {
+     "avatar": "nimb"
+    }
+   },
+   "sort": 200001,
+   "_key": "!actors.items!H7PQxxRgGCDT7P7s.vPKpAKyhiTOkCf1T"
+  },
+  {
+   "_id": "9xVmdbtYxFQU2L64",
+   "name": "Eu Movo as Peças!",
+   "type": "poder",
+   "img": "icons/magic/symbols/runes-star-orange.webp",
+   "system": {
+    "description": {
+     "value": "<p>No começo da rodada, o Avatar rola 1d6 e move cada criatura a sua escolha em alcance médio um número de quadrados igual ao resultado, em uma direção a sua escolha.</p>",
+     "unidentified": ""
+    },
+    "source": "Deuses de Arton",
+    "ativacao": {
+     "execucao": "",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "racial",
+    "subtipo": "",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   },
+   "effects": [],
+   "flags": {
+    "t20-avatares-de-arton": {
+     "avatar": "nimb"
+    }
+   },
+   "sort": 200002,
+   "_key": "!actors.items!H7PQxxRgGCDT7P7s.9xVmdbtYxFQU2L64"
+  },
+  {
+   "_id": "Te10NuIrkcspOp3G",
+   "name": "Mimsicais Dados Frumiosos",
+   "type": "poder",
+   "img": "icons/magic/symbols/runes-star-orange.webp",
+   "system": {
+    "description": {
+     "value": "<p><em>Padrão</em></p><p>O Avatar faz alguma coisa que gera um efeito inesperado. Role 1d7 e use o efeito correspondente entre os descritos a seguir.</p><ul><li>1) Role novamente, escolha outro efeito desta tabela e role novamente.</li><li>2) Um guincho metálico ressoa freneticamente. Inimigos em alcance médio sofrem 10d12 pontos de dano de impacto e ficam surdos (Fort CD 55 reduz à metade e evita a condição).</li><li>3) O Avatar pega a linha de pensamento de alguém e desfere um golpe com ela. Inimigos em uma linha de 15m sofrem 12d10+10d8 pontos de dano psíquico e ficam confusos (Von CD 55 reduz à metade e evita a condição).</li><li>4) Um animal muito fofinho se materializa em pleno ar e abraça o Avatar. Ele (o Avatar, não o animal fofinho) recupera 20d10 PV e cura uma das condições que o esteja afetando.</li><li>5) Um dragão de duas cabeças sai de uma das mangas do Avatar e sopra tibares em um cone em de 18m (se o Avatar não tinha mangas, uma roupa com mangas se materializa em sua forma… você, hein, se apegando a detalhes!). Cada criatura na área sofre 10d12 pontos de dano de fogo e 10d12 pontos de dano de impacto e recebe uma quantidade de tibares igual ao dano causado (Ref CD 55 reduz o dano e a quantidade de tibares à metade).</li><li>6) Todos os efeitos de 2 a 5 ocorrem ao mesmo tempo.</li><li>7) Todos os efeitos acima e o Avatar de Nimb ainda ganha um queijo.</li></ul>",
+     "unidentified": ""
+    },
+    "source": "Deuses de Arton",
+    "ativacao": {
+     "execucao": "action",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "racial",
+    "subtipo": "",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   },
+   "effects": [],
+   "flags": {
+    "t20-avatares-de-arton": {
+     "avatar": "nimb"
+    }
+   },
+   "sort": 200003,
+   "_key": "!actors.items!H7PQxxRgGCDT7P7s.Te10NuIrkcspOp3G"
+  },
+  {
+   "_id": "GMYEyhgEU2K4IraT",
+   "name": "óDiO aO PRevIsíVEl",
+   "type": "poder",
+   "img": "icons/magic/symbols/runes-star-orange.webp",
+   "system": {
+    "description": {
+     "value": "<p>O Avatar odeia previsibilidade e pune quem não guarda nenhuma surpresa. Sempre que uma criatura em alcance médio escolher 10 em um teste ou executar a mesma ação que executou em sua rodada anterior, o Avatar causa a ela 10d20 pontos de dano psíquico e a criatura não pode mais executar essa ação ou escolher 10 com essa perícia específica até o fim da cena (Von CD 55 reduz à metade e evita a restrição de ações).</p>",
+     "unidentified": ""
+    },
+    "source": "Deuses de Arton",
+    "ativacao": {
+     "execucao": "",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "racial",
+    "subtipo": "",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   },
+   "effects": [],
+   "flags": {
+    "t20-avatares-de-arton": {
+     "avatar": "nimb"
+    }
+   },
+   "sort": 200004,
+   "_key": "!actors.items!H7PQxxRgGCDT7P7s.GMYEyhgEU2K4IraT"
+  },
+  {
+   "_id": "mcqfJS8OiGzw2jFf",
+   "name": "Ou Não",
+   "type": "poder",
+   "img": "icons/magic/symbols/runes-star-orange.webp",
+   "system": {
+    "description": {
+     "value": "<p><em>Reação</em></p><p>Uma vez por cena, o Avatar desfaz uma série de acontecimentos recentes. Quando ele usa esta habilidade, todos os eventos da rodada atual são desfeitos (como se nunca tivessem ocorrido) e o presente retorna para o início da rodada anterior do Avatar. Esta habilidade afeta apenas os eventos da cena atual. O resto do mundo segue sua vida feliz mas, para evitar paradoxos incompreensíveis, o restante de Arton fica aguardando pacientemente até que essa rodada seja resolvida e todos retornem ao mesmo momento no tempo (que gentil da parte deles).</p>",
+     "unidentified": ""
+    },
+    "source": "Deuses de Arton",
+    "ativacao": {
+     "execucao": "reaction",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "racial",
+    "subtipo": "",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   },
+   "effects": [],
+   "flags": {
+    "t20-avatares-de-arton": {
+     "avatar": "nimb"
+    }
+   },
+   "sort": 200005,
+   "_key": "!actors.items!H7PQxxRgGCDT7P7s.mcqfJS8OiGzw2jFf"
+  },
+  {
+   "_id": "Yco5U4q4muiJroq1",
+   "name": "Sorrelfliflo Galunflante",
+   "type": "poder",
+   "img": "icons/magic/symbols/runes-star-orange.webp",
+   "system": {
+    "description": {
+     "value": "<p>O Avatar tem todos os deslocamentos que existem nos livros, que existiram em livros passados e que existirão em livros futuros, ou não.</p>",
+     "unidentified": ""
+    },
+    "source": "Deuses de Arton",
+    "ativacao": {
+     "execucao": "",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "racial",
+    "subtipo": "",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   },
+   "effects": [],
+   "flags": {
+    "t20-avatares-de-arton": {
+     "avatar": "nimb"
+    }
+   },
+   "sort": 200006,
+   "_key": "!actors.items!H7PQxxRgGCDT7P7s.Yco5U4q4muiJroq1"
+  },
+  {
+   "_id": "rD1N6RqfYxLZ5V4R",
+   "name": "Sorte e Azar",
+   "type": "poder",
+   "img": "icons/magic/symbols/runes-star-orange.webp",
+   "system": {
+    "description": {
+     "value": "<p>No final de cada turno do Avatar, role 1d6. Em um valor ímpar, até o início do próximo turno do Avatar todos os sucessos em testes se tornam falhas e todas as falhas se tornam sucessos (para efeito de margens de ameaça e habilidades como Almejar o Impossível, considere que um resultado 1 no d20 equivale a um 20, um 2 equivale a um 19 e assim por diante).</p>",
+     "unidentified": ""
+    },
+    "source": "Deuses de Arton",
+    "ativacao": {
+     "execucao": "",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "racial",
+    "subtipo": "",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   },
+   "effects": [],
+   "flags": {
+    "t20-avatares-de-arton": {
+     "avatar": "nimb"
+    }
+   },
+   "sort": 200007,
+   "_key": "!actors.items!H7PQxxRgGCDT7P7s.rD1N6RqfYxLZ5V4R"
+  }
+ ],
+ "effects": [],
+ "flags": {
+  "tormenta20": {
+   "version": "1.5.015"
+  },
+  "t20-avatares-de-arton": {
+   "avatar": "nimb",
+   "deus": "Nimb",
+   "nd": "S+",
+   "cor": "#9b4fd1"
+  }
+ },
+ "prototypeToken": {
+  "name": "Avatar de Nimb",
+  "actorLink": true,
+  "disposition": 1,
+  "displayBars": 20,
+  "displayName": 20,
+  "bar1": {
+   "attribute": "attributes.pv"
+  },
+  "bar2": {
+   "attribute": "attributes.pm"
+  },
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "icons/svg/mystery-man.svg"
+  }
+ },
+ "sort": 0,
+ "_key": "!actors!H7PQxxRgGCDT7P7s"
+}

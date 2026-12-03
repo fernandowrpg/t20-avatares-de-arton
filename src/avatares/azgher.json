@@ -1,0 +1,1383 @@
+{
+ "_id": "eZ7BSPum9Sqk1Rhd",
+ "name": "Avatar de Azgher",
+ "type": "npc",
+ "img": "icons/svg/mystery-man.svg",
+ "folder": null,
+ "system": {
+  "atributos": {
+   "for": {
+    "value": 0,
+    "bonus": 0,
+    "base": 14,
+    "racial": 0
+   },
+   "des": {
+    "value": 0,
+    "bonus": 0,
+    "base": 7,
+    "racial": 0
+   },
+   "con": {
+    "value": 0,
+    "bonus": 0,
+    "base": 10,
+    "racial": 0
+   },
+   "int": {
+    "value": 0,
+    "bonus": 0,
+    "base": 10,
+    "racial": 0
+   },
+   "sab": {
+    "value": 0,
+    "bonus": 0,
+    "base": 14,
+    "racial": 0
+   },
+   "car": {
+    "value": 0,
+    "bonus": 0,
+    "base": 10,
+    "racial": 0
+   }
+  },
+  "attributes": {
+   "cd": 52,
+   "pv": {
+    "value": 2752,
+    "min": -1376,
+    "max": 2752,
+    "temp": 0
+   },
+   "pm": {
+    "value": 0,
+    "min": 0,
+    "max": 0,
+    "temp": 0
+   },
+   "movement": {
+    "burrow": {
+     "base": 0,
+     "bonus": []
+    },
+    "climb": {
+     "base": 0,
+     "bonus": []
+    },
+    "fly": {
+     "base": 0,
+     "bonus": []
+    },
+    "swim": {
+     "base": 0,
+     "bonus": []
+    },
+    "walk": {
+     "base": 18,
+     "bonus": []
+    },
+    "unit": "m",
+    "hover": false,
+    "tags": []
+   },
+   "defesa": {
+    "base": 51,
+    "value": 0,
+    "outros": 0,
+    "atributo": "des",
+    "pda": 0,
+    "bonus": [],
+    "condi": 0
+   },
+   "sentidos": {
+    "value": [
+     "cegas"
+    ],
+    "custom": ""
+   },
+   "conjuracao": "sab",
+   "nivel": {
+    "value": 20,
+    "xp": {
+     "value": 0,
+     "pct": 0,
+     "proximo": 0
+    }
+   },
+   "nd": "20",
+   "carga": {
+    "value": 0,
+    "base": 10,
+    "bonus": [],
+    "max": 0,
+    "pct": 0,
+    "encumbered": false,
+    "atributo": "for",
+    "limit": 0
+   },
+   "treino": 0
+  },
+  "detalhes": {
+   "biography": {
+    "value": "<p><strong>ND S</strong> — Espirito Médio. <em>Deuses de Arton, p. 165.</em></p><p><strong>Sentidos:</strong> percepção às cegas (ilimitado). <strong>Deslocamento:</strong> 18m (12q), sem redução por terreno difícil.</p><p><strong>Defesas especiais:</strong> evasão aprimorada,  imunidade a dano de luz,  fogo e trevas,  maior que a morte,  redução de dano 20,  resistência a magia +5</p><p><strong>Perícias:</strong> Acrobacia +25, Diplomacia +31, Intimidação +31,Intuição +35, Misticismo +31, Religião +40, Sobrevivência +35.</p><p><strong>Equipamento:</strong> Labareda , Mensageiro do Deserto e Raio de Sol</p>",
+    "public": ""
+   },
+   "raca": "",
+   "tipo": "esp",
+   "divindade": "Azgher",
+   "equipamento": "Labareda , Mensageiro do Deserto e Raio de Sol",
+   "resistencias": "evasão aprimorada,  imunidade a dano de luz,  fogo e trevas,  maior que a morte,  redução de dano 20,  resistência a magia +5",
+   "tesouro": "Nenhum.",
+   "role": "solo",
+   "origem": "",
+   "ataquescac": "Labareda x2 +58 (3d6+38 mais 6d6 fogo, 15/x3); Raio de Sol x2 +58 (4d8+38 mais 2d12 luz, x2)",
+   "movimento": "18m (12q), sem redução por terreno difícil",
+   "ataquesad": "Mensageiro do Deserto x2 +58 (4d12+45 mais 6d6 fogo, x2)"
+  },
+  "tracos": {
+   "tamanho": "med",
+   "resistencias": {
+    "perda": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "acido": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "corte": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "eletricidade": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "essencia": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "fogo": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": true,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "frio": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "impacto": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "luz": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": true,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "psiquico": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "perfuracao": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "trevas": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": true,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "dano": {
+     "value": 20,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    }
+   },
+   "ic": {
+    "value": [],
+    "custom": ""
+   },
+   "idiomas": {
+    "value": [
+     "comum"
+    ]
+   },
+   "profArmaduras": {
+    "value": []
+   },
+   "profArmas": {
+    "value": []
+   }
+  },
+  "dinheiro": {
+   "tl": 0,
+   "to": 0,
+   "tp": 0,
+   "tc": 0
+  },
+  "pericias": {
+   "acro": {
+    "value": 0,
+    "atributo": "des",
+    "outros": 2,
+    "treinado": true,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "ades": {
+    "value": 0,
+    "atributo": "car",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "atle": {
+    "value": 0,
+    "atributo": "for",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "atua": {
+    "value": 0,
+    "atributo": "car",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "cava": {
+    "value": 0,
+    "atributo": "des",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "conh": {
+    "value": 0,
+    "atributo": "int",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "cura": {
+    "value": 0,
+    "atributo": "sab",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "dipl": {
+    "value": 0,
+    "atributo": "car",
+    "outros": 5,
+    "treinado": true,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "enga": {
+    "value": 0,
+    "atributo": "car",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "fort": {
+    "value": 0,
+    "atributo": "con",
+    "outros": 16,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "furt": {
+    "value": 0,
+    "atributo": "des",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "guer": {
+    "value": 0,
+    "atributo": "int",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "inic": {
+    "value": 0,
+    "atributo": "des",
+    "outros": 8,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "inti": {
+    "value": 0,
+    "atributo": "car",
+    "outros": 5,
+    "treinado": true,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "intu": {
+    "value": 0,
+    "atributo": "sab",
+    "outros": 5,
+    "treinado": true,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "inve": {
+    "value": 0,
+    "atributo": "int",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "joga": {
+    "value": 0,
+    "atributo": "car",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "ladi": {
+    "value": 0,
+    "atributo": "des",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "luta": {
+    "value": 0,
+    "atributo": "for",
+    "outros": 34,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "mist": {
+    "value": 0,
+    "atributo": "int",
+    "outros": 5,
+    "treinado": true,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "nobr": {
+    "value": 0,
+    "atributo": "int",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "ofi0": {
+    "value": 0,
+    "atributo": "int",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "perc": {
+    "value": 0,
+    "atributo": "sab",
+    "outros": 16,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "pilo": {
+    "value": 0,
+    "atributo": "des",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "pont": {
+    "value": 0,
+    "atributo": "des",
+    "outros": 41,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "refl": {
+    "value": 0,
+    "atributo": "des",
+    "outros": 8,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "reli": {
+    "value": 0,
+    "atributo": "sab",
+    "outros": 10,
+    "treinado": true,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "sobr": {
+    "value": 0,
+    "atributo": "sab",
+    "outros": 5,
+    "treinado": true,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   },
+   "vont": {
+    "value": 0,
+    "atributo": "sab",
+    "outros": 9,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "condi": 0,
+    "bonus": [],
+    "custom": false,
+    "label": ""
+   }
+  }
+ },
+ "items": [
+  {
+   "_id": "t7evTGqrx6U4bUlT",
+   "name": "Labareda x2",
+   "type": "arma",
+   "img": "icons/skills/melee/strike-sword-steel-yellow.webp",
+   "system": {
+    "description": {
+     "value": "<p>Labareda x2: ataque +58, dano 3d6+38 (corte) mais 6d6 fogo, crítico 15/x3.</p>",
+     "unidentified": ""
+    },
+    "source": "Deuses de Arton",
+    "equipado": 1,
+    "equipado2": {
+     "slot": 0,
+     "type": "hand"
+    },
+    "carregado": true,
+    "peso": 0,
+    "espacos": 0,
+    "qtd": 1,
+    "preco": 0,
+    "pv": {
+     "value": 0,
+     "max": 0
+    },
+    "rd": 0,
+    "rolls": [
+     {
+      "name": "Ataque",
+      "key": "ataque0",
+      "type": "ataque",
+      "parts": [
+       [
+        "1d20",
+        "",
+        ""
+       ],
+       [
+        "58",
+        "",
+        ""
+       ]
+      ],
+      "versatil": "",
+      "adaptavel": ""
+     },
+     {
+      "name": "Dano",
+      "key": "dano1",
+      "type": "dano",
+      "parts": [
+       [
+        "3d6+38",
+        "corte",
+        ""
+       ],
+       [
+        "6d6",
+        "fogo",
+        ""
+       ]
+      ],
+      "versatil": "",
+      "adaptavel": ""
+     }
+    ],
+    "criticoM": 15,
+    "criticoX": 3,
+    "alcance": "",
+    "tipoUso": "sim",
+    "propriedades": {
+     "ada": false,
+     "agi": false,
+     "alo": false,
+     "arr": false,
+     "dst": false,
+     "dms": false,
+     "dup": false,
+     "lev": false,
+     "mun": false,
+     "ver": false,
+     "des": false,
+     "hib": false
+    },
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "ativacao": {
+     "custo": null,
+     "condicao": "",
+     "execucao": "",
+     "qtd": "",
+     "special": ""
+    },
+    "consume": {
+     "amount": null,
+     "mpMultiplier": false,
+     "type": "",
+     "target": ""
+    },
+    "chatGif": "",
+    "proficiencia": "natural",
+    "proposito": "corpo-a-corpo",
+    "empunhadura": "leve",
+    "size": "normal",
+    "ataques": 0,
+    "rolltags": [],
+    "automationtags": [],
+    "enableAutoUpgrades": true
+   },
+   "effects": [],
+   "flags": {
+    "t20-avatares-de-arton": {
+     "avatar": "azgher"
+    }
+   },
+   "sort": 100000,
+   "_key": "!actors.items!eZ7BSPum9Sqk1Rhd.t7evTGqrx6U4bUlT"
+  },
+  {
+   "_id": "8vib2hX2a7biZdzx",
+   "name": "Raio de Sol x2",
+   "type": "arma",
+   "img": "icons/skills/melee/strike-sword-steel-yellow.webp",
+   "system": {
+    "description": {
+     "value": "<p>Raio de Sol x2: ataque +58, dano 4d8+38 (perfuracao) mais 2d12 luz, crítico x2.</p>",
+     "unidentified": ""
+    },
+    "source": "Deuses de Arton",
+    "equipado": 1,
+    "equipado2": {
+     "slot": 0,
+     "type": "hand"
+    },
+    "carregado": true,
+    "peso": 0,
+    "espacos": 0,
+    "qtd": 1,
+    "preco": 0,
+    "pv": {
+     "value": 0,
+     "max": 0
+    },
+    "rd": 0,
+    "rolls": [
+     {
+      "name": "Ataque",
+      "key": "ataque0",
+      "type": "ataque",
+      "parts": [
+       [
+        "1d20",
+        "",
+        ""
+       ],
+       [
+        "58",
+        "",
+        ""
+       ]
+      ],
+      "versatil": "",
+      "adaptavel": ""
+     },
+     {
+      "name": "Dano",
+      "key": "dano1",
+      "type": "dano",
+      "parts": [
+       [
+        "4d8+38",
+        "perfuracao",
+        ""
+       ],
+       [
+        "2d12",
+        "luz",
+        ""
+       ]
+      ],
+      "versatil": "",
+      "adaptavel": ""
+     }
+    ],
+    "criticoM": 20,
+    "criticoX": 2,
+    "alcance": "",
+    "tipoUso": "sim",
+    "propriedades": {
+     "ada": false,
+     "agi": false,
+     "alo": false,
+     "arr": false,
+     "dst": false,
+     "dms": false,
+     "dup": false,
+     "lev": false,
+     "mun": false,
+     "ver": false,
+     "des": false,
+     "hib": false
+    },
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "ativacao": {
+     "custo": null,
+     "condicao": "",
+     "execucao": "",
+     "qtd": "",
+     "special": ""
+    },
+    "consume": {
+     "amount": null,
+     "mpMultiplier": false,
+     "type": "",
+     "target": ""
+    },
+    "chatGif": "",
+    "proficiencia": "natural",
+    "proposito": "corpo-a-corpo",
+    "empunhadura": "leve",
+    "size": "normal",
+    "ataques": 0,
+    "rolltags": [],
+    "automationtags": [],
+    "enableAutoUpgrades": true
+   },
+   "effects": [],
+   "flags": {
+    "t20-avatares-de-arton": {
+     "avatar": "azgher"
+    }
+   },
+   "sort": 100001,
+   "_key": "!actors.items!eZ7BSPum9Sqk1Rhd.8vib2hX2a7biZdzx"
+  },
+  {
+   "_id": "L3dZ5ApJgxJ1mo7N",
+   "name": "Mensageiro do Deserto x2",
+   "type": "arma",
+   "img": "icons/skills/ranged/arrow-flying-white-blue.webp",
+   "system": {
+    "description": {
+     "value": "<p>Mensageiro do Deserto x2: ataque +58, dano 4d12+45 (perfuracao) mais 6d6 fogo, crítico x2.</p>",
+     "unidentified": ""
+    },
+    "source": "Deuses de Arton",
+    "equipado": 1,
+    "equipado2": {
+     "slot": 0,
+     "type": "hand"
+    },
+    "carregado": true,
+    "peso": 0,
+    "espacos": 0,
+    "qtd": 1,
+    "preco": 0,
+    "pv": {
+     "value": 0,
+     "max": 0
+    },
+    "rd": 0,
+    "rolls": [
+     {
+      "name": "Ataque",
+      "key": "ataque0",
+      "type": "ataque",
+      "parts": [
+       [
+        "1d20",
+        "",
+        ""
+       ],
+       [
+        "58",
+        "",
+        ""
+       ]
+      ],
+      "versatil": "",
+      "adaptavel": ""
+     },
+     {
+      "name": "Dano",
+      "key": "dano1",
+      "type": "dano",
+      "parts": [
+       [
+        "4d12+45",
+        "perfuracao",
+        ""
+       ],
+       [
+        "6d6",
+        "fogo",
+        ""
+       ]
+      ],
+      "versatil": "",
+      "adaptavel": ""
+     }
+    ],
+    "criticoM": 20,
+    "criticoX": 2,
+    "alcance": "",
+    "tipoUso": "sim",
+    "propriedades": {
+     "ada": false,
+     "agi": false,
+     "alo": false,
+     "arr": false,
+     "dst": false,
+     "dms": false,
+     "dup": false,
+     "lev": false,
+     "mun": false,
+     "ver": false,
+     "des": false,
+     "hib": false
+    },
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "ativacao": {
+     "custo": null,
+     "condicao": "",
+     "execucao": "",
+     "qtd": "",
+     "special": ""
+    },
+    "consume": {
+     "amount": null,
+     "mpMultiplier": false,
+     "type": "",
+     "target": ""
+    },
+    "chatGif": "",
+    "proficiencia": "natural",
+    "proposito": "distancia",
+    "empunhadura": "leve",
+    "size": "normal",
+    "ataques": 0,
+    "rolltags": [],
+    "automationtags": [],
+    "enableAutoUpgrades": true
+   },
+   "effects": [],
+   "flags": {
+    "t20-avatares-de-arton": {
+     "avatar": "azgher"
+    }
+   },
+   "sort": 100050,
+   "_key": "!actors.items!eZ7BSPum9Sqk1Rhd.L3dZ5ApJgxJ1mo7N"
+  },
+  {
+   "_id": "EAgrhzcI8EpWCnUl",
+   "name": "Aquele-que-Tudo-Vê",
+   "type": "poder",
+   "img": "icons/magic/symbols/runes-star-orange.webp",
+   "system": {
+    "description": {
+     "value": "<p>O Avatar de Azgher está sempre sob efeito de Visão da Verdade, com todos os aprimoramentos.</p>",
+     "unidentified": ""
+    },
+    "source": "Deuses de Arton",
+    "ativacao": {
+     "execucao": "",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "racial",
+    "subtipo": "",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   },
+   "effects": [],
+   "flags": {
+    "t20-avatares-de-arton": {
+     "avatar": "azgher"
+    }
+   },
+   "sort": 200000,
+   "_key": "!actors.items!eZ7BSPum9Sqk1Rhd.EAgrhzcI8EpWCnUl"
+  },
+  {
+   "_id": "txwbX6cTDFZXI27S",
+   "name": "Centelha Divina",
+   "type": "poder",
+   "img": "icons/magic/symbols/runes-star-orange.webp",
+   "system": {
+    "description": {
+     "value": "<p>O Avatar lança qualquer magia divina como um clérigo de 20º nível sem gastar PM (CD 52, limite de PM 20) e pode lançar Cólera de Azgher uma vez por rodada como uma ação livre.</p>",
+     "unidentified": ""
+    },
+    "source": "Deuses de Arton",
+    "ativacao": {
+     "execucao": "",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "racial",
+    "subtipo": "",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   },
+   "effects": [],
+   "flags": {
+    "t20-avatares-de-arton": {
+     "avatar": "azgher"
+    }
+   },
+   "sort": 200001,
+   "_key": "!actors.items!eZ7BSPum9Sqk1Rhd.txwbX6cTDFZXI27S"
+  },
+  {
+   "_id": "JOYUEZY9KGvQKsYz",
+   "name": "Escaramuça Vigilante",
+   "type": "poder",
+   "img": "icons/magic/symbols/runes-star-orange.webp",
+   "system": {
+    "description": {
+     "value": "<p>Quando se move 6m ou mais, o Avatar recebe +10 na Defesa e em Reflexos, e +3d8 nas rolagens de dano até o início do seu próximo turno. Além disso, pode fazer um ataque com Raio de Sol contra qualquer inimigo que saia do seu alcance.</p>",
+     "unidentified": ""
+    },
+    "source": "Deuses de Arton",
+    "ativacao": {
+     "execucao": "",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "racial",
+    "subtipo": "",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   },
+   "effects": [],
+   "flags": {
+    "t20-avatares-de-arton": {
+     "avatar": "azgher"
+    }
+   },
+   "sort": 200002,
+   "_key": "!actors.items!eZ7BSPum9Sqk1Rhd.JOYUEZY9KGvQKsYz"
+  },
+  {
+   "_id": "Gux3IRf2F6uwON2P",
+   "name": "Presença Calorosa",
+   "type": "poder",
+   "img": "icons/magic/symbols/runes-star-orange.webp",
+   "system": {
+    "description": {
+     "value": "<p>No início do turno do Avatar, criaturas à escolha dele em um raio de 30m sofrem 3d6 pontos de dano de fogo. Esse dano só pode ser curado fora dessa área. Metabolismo.</p>",
+     "unidentified": ""
+    },
+    "source": "Deuses de Arton",
+    "ativacao": {
+     "execucao": "",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "racial",
+    "subtipo": "",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   },
+   "effects": [],
+   "flags": {
+    "t20-avatares-de-arton": {
+     "avatar": "azgher"
+    }
+   },
+   "sort": 200003,
+   "_key": "!actors.items!eZ7BSPum9Sqk1Rhd.Gux3IRf2F6uwON2P"
+  },
+  {
+   "_id": "kNlEMWugszcopiFC",
+   "name": "Tempestade Solar",
+   "type": "poder",
+   "img": "icons/magic/symbols/runes-star-orange.webp",
+   "system": {
+    "description": {
+     "value": "<p><em>Completa</em></p><p>Todas as criaturas em uma esfera de 6m em alcance médio sofrem 100 pontos de dano de essência, todas as magias na área são automaticamente dissipadas e todos os itens mágicos na área, exceto artefatos, viram itens mundanos até o fim da cena (Fort CD 55 reduz à metade e evita o efeito sobre suas magias e itens mágicos). Recarga (movimento).</p>",
+     "unidentified": ""
+    },
+    "source": "Deuses de Arton",
+    "ativacao": {
+     "execucao": "full",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "racial",
+    "subtipo": "",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   },
+   "effects": [],
+   "flags": {
+    "t20-avatares-de-arton": {
+     "avatar": "azgher"
+    }
+   },
+   "sort": 200004,
+   "_key": "!actors.items!eZ7BSPum9Sqk1Rhd.kNlEMWugszcopiFC"
+  },
+  {
+   "_id": "CKOzRNGkv6IA4PyG",
+   "name": "Todo Ouro Pertence a Azgher",
+   "type": "poder",
+   "img": "icons/magic/symbols/runes-star-orange.webp",
+   "system": {
+    "description": {
+     "value": "<p><em>Padrão</em></p><p>O Avatar absorve todo o ouro em um raio de 30m. Isso inclui tibares de ouro, itens banhados a ouro e quaisquer outros itens de ouro a critério do mestre (Ref CD 52 evita que seus itens sejam absorvidos, mas atrai a ira do Avatar).</p>",
+     "unidentified": ""
+    },
+    "source": "Deuses de Arton",
+    "ativacao": {
+     "execucao": "action",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "inst",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "racial",
+    "subtipo": "",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+   },
+   "effects": [],
+   "flags": {
+    "t20-avatares-de-arton": {
+     "avatar": "azgher"
+    }
+   },
+   "sort": 200005,
+   "_key": "!actors.items!eZ7BSPum9Sqk1Rhd.CKOzRNGkv6IA4PyG"
+  }
+ ],
+ "effects": [],
+ "flags": {
+  "tormenta20": {
+   "version": "1.5.015"
+  },
+  "t20-avatares-de-arton": {
+   "avatar": "azgher",
+   "deus": "Azgher",
+   "nd": "S",
+   "cor": "#e0a526"
+  }
+ },
+ "prototypeToken": {
+  "name": "Avatar de Azgher",
+  "actorLink": true,
+  "disposition": 1,
+  "displayBars": 20,
+  "displayName": 20,
+  "bar1": {
+   "attribute": "attributes.pv"
+  },
+  "bar2": {
+   "attribute": "attributes.pm"
+  },
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "icons/svg/mystery-man.svg"
+  }
+ },
+ "sort": 0,
+ "_key": "!actors!eZ7BSPum9Sqk1Rhd"
+}

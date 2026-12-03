@@ -1,0 +1,20 @@
+{
+	"name": "t20-avatares-de-arton",
+	"version": "1.0.0",
+	"private": true,
+	"description": "Os 20 avatares dos deuses do Panteão (Deuses de Arton) como ameaças do Tormenta20 no Foundry VTT.",
+	"type": "module",
+	"license": "UNLICENSED",
+	"foundry": {
+		"github": "fernandowrpg/t20-avatares-de-arton"
+	},
+	"scripts": {
+		"build:packs": "node tools/build-packs.mjs",
+		"build:release": "node tools/build-release.mjs",
+		"build": "npm run build:packs && npm run build:release"
+	},
+	"devDependencies": {
+		"@foundryvtt/foundryvtt-cli": "^1.1.0",
+		"adm-zip": "^0.5.16"
+	}
+}
